@@ -36,3 +36,4 @@ class AdminSeeder extends Seeder
         }
     }
 }
+
